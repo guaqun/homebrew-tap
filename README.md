@@ -1,2 +1,5 @@
-# homebrew-tap
-Homebrew tap for guaqun apps
+# guaqun Homebrew Tap
+
+```bash
+brew install --cask guaqun/tap/squirrel-manager
+```
