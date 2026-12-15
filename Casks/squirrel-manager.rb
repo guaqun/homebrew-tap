@@ -1,6 +1,6 @@
 cask "squirrel-manager" do
-  version "1.0.1"
-  sha256 "5071c8cca0a54591b694c127328b0aca22d542056dc55347a256b4a1fd8ed90b"
+  version "1.0.2"
+  sha256 "5b4d9f58f031453aa93b77d79d60a2e72c07c9c7dea78f8056ca5dc879b213ba"
 
   url "https://github.com/guaqun/squirrel-manager/releases/download/v#{version}/squirrel-manager-#{version}-arm64.dmg"
   name "鼠管家"
