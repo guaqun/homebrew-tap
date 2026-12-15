@@ -9,7 +9,7 @@ cask "squirrel-manager" do
   homepage "https://github.com/guaqun/squirrel-manager"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "鼠管家.app"
 
