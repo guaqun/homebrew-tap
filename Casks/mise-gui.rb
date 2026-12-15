@@ -1,6 +1,6 @@
 cask "mise-gui" do
-  version "1.0.0"
-  sha256 "acdf73b99796016509623d63242cc34a90c7bd31e589205b39ce057a32619c9d"
+  version "1.1.0"
+  sha256 "bcda6476f96af72fc9eb71d1dcf766c6415bc53d7e7eeeff9717a20423670e2b"
 
   url "https://github.com/guaqun/mise-gui/releases/download/v#{version}/mise-gui-#{version}-arm64.dmg"
   name "mise GUI"
